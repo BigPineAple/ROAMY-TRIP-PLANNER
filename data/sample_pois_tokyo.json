@@ -1,0 +1,14 @@
+[
+  {"name": "Senso-ji Temple", "lat": 35.7148, "lng": 139.7967, "visit_time": 1.5},
+  {"name": "Shibuya Crossing", "lat": 35.6595, "lng": 139.7005, "visit_time": 1.0},
+  {"name": "Meiji Shrine", "lat": 35.6764, "lng": 139.6993, "visit_time": 1.5},
+  {"name": "Tokyo Tower", "lat": 35.6586, "lng": 139.7454, "visit_time": 1.0},
+  {"name": "Tsukiji Outer Market", "lat": 35.6655, "lng": 139.7708, "visit_time": 2.0},
+  {"name": "Ueno Park", "lat": 35.7156, "lng": 139.7745, "visit_time": 1.5},
+  {"name": "Roppongi Hills", "lat": 35.6605, "lng": 139.7290, "visit_time": 1.0},
+  {"name": "Imperial Palace (East Gardens)", "lat": 35.6852, "lng": 139.7528, "visit_time": 1.5},
+  {"name": "Akihabara (electronics)", "lat": 35.6987, "lng": 139.7731, "visit_time": 1.0},
+  {"name": "Odaiba (teamLab nearby)", "lat": 35.6285, "lng": 139.7769, "visit_time": 2.0},
+  {"name": "Kabukicho (Shinjuku)", "lat": 35.6940, "lng": 139.7017, "visit_time": 1.0},
+  {"name": "Harajuku (Takeshita Street)", "lat": 35.6702, "lng": 139.7020, "visit_time": 1.0}
+]

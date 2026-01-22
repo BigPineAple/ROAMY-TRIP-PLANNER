@@ -1,0 +1,17 @@
+[
+  {"name": "Statue of Liberty", "lat": 40.6892, "lng": -74.0445, "visit_time": 2.0},
+  {"name": "Central Park", "lat": 40.785091, "lng": -73.968285, "visit_time": 3.0},
+  {"name": "Times Square", "lat": 40.7580, "lng": -73.9855, "visit_time": 1.5},
+  {"name": "Brooklyn Bridge", "lat": 40.7061, "lng": -73.9969, "visit_time": 1.0},
+  {"name": "Golden Gate Bridge", "lat": 37.8199, "lng": -122.4783, "visit_time": 1.0},
+  {"name": "Alcatraz Island", "lat": 37.8267, "lng": -122.4230, "visit_time": 2.5},
+  {"name": "Yosemite Valley (Tunnel View)", "lat": 37.7159, "lng": -119.6760, "visit_time": 4.0},
+  {"name": "Grand Canyon South Rim", "lat": 36.0544, "lng": -112.1401, "visit_time": 5.0},
+  {"name": "Yellowstone (Old Faithful)", "lat": 44.4605, "lng": -110.8281, "visit_time": 3.0},
+  {"name": "Mount Rushmore", "lat": 43.8791, "lng": -103.4591, "visit_time": 1.5},
+  {"name": "Niagara Falls (US side)", "lat": 43.0799, "lng": -79.0747, "visit_time": 2.0},
+  {"name": "Mall of America (Minneapolis)", "lat": 44.8547, "lng": -93.2427, "visit_time": 2.0},
+  {"name": "National Mall (Washington D.C.)", "lat": 38.8893, "lng": -77.0502, "visit_time": 3.0},
+  {"name": "Hollywood Walk of Fame", "lat": 34.1016, "lng": -118.3269},
+  {"name": "Kennedy Space Center (visitor complex)", "lat": 28.5729, "lng": -80.6490, "visit_time": 4.0}
+]

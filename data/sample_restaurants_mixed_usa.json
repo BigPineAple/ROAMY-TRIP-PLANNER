@@ -1,0 +1,9 @@
+[
+  {"name": "Joe's New York Deli", "lat": 40.7306, "lng": -73.9955, "rating": 4.3, "reviews": 5200},
+  {"name": "West Coast Steakhouse", "lat": 37.8080, "lng": -122.4177, "rating": 4.5, "reviews": 2100},
+  {"name": "Yosemite Grill", "lat": 37.7486, "lng": -119.5886, "rating": 4.2, "reviews": 800},
+  {"name": "Canyon View Café", "lat": 36.0570, "lng": -112.1422, "rating": 4.1, "reviews": 600},
+  {"name": "Old Faithful Inn Dining", "lat": 44.4605, "lng": -110.8281, "rating": 4.0, "reviews": 950},
+  {"name": "National Mall Bistro", "lat": 38.8899, "lng": -77.0091, "rating": 4.2, "reviews": 1700},
+  {"name": "Hollywood Brasserie", "lat": 34.1016, "lng": -118.3269, "rating": 4.3, "reviews": 3400}
+]

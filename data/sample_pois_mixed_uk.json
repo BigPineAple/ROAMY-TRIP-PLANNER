@@ -1,0 +1,15 @@
+[
+  {"name": "British Museum (London)", "lat": 51.5194, "lng": -0.1269, "visit_time": 2.0},
+  {"name": "Tower of London", "lat": 51.5081, "lng": -0.0759, "visit_time": 2.5},
+  {"name": "Buckingham Palace", "lat": 51.5014, "lng": -0.1419, "visit_time": 1.0},
+  {"name": "Camden Market", "lat": 51.5416, "lng": -0.1420, "visit_time": 1.5},
+  {"name": "Stonehenge", "lat": 51.1789, "lng": -1.8262, "visit_time": 2.0},
+  {"name": "Bath Roman Baths", "lat": 51.3813, "lng": -2.3590, "visit_time": 1.5},
+  {"name": "York Minster (York)", "lat": 53.9626, "lng": -1.0803, "visit_time": 1.5},
+  {"name": "Edinburgh Castle", "lat": 55.9486, "lng": -3.1999, "visit_time": 2.0},
+  {"name": "Loch Ness (Urquhart Castle)", "lat": 57.3230, "lng": -4.4244, "visit_time": 3.0},
+  {"name": "Giant's Causeway", "lat": 55.2408, "lng": -6.5116, "visit_time": 2.0},
+  {"name": "Lake District (Windermere)", "lat": 54.3659, "lng": -2.9273, "visit_time": 3.0},
+  {"name": "Snowdonia (Snowdon Summit)", "lat": 53.0685, "lng": -4.0760},
+  {"name": "Hadrian's Wall (Vindolanda)", "lat": 54.9964, "lng": -2.3723, "visit_time": 1.5}
+]

@@ -1,0 +1,14 @@
+[
+  {"name": "Eiffel Tower", "lat": 48.8584, "lng": 2.2945, "visit_time": 2},
+  {"name": "Louvre Museum", "lat": 48.8606, "lng": 2.3376, "visit_time": 3},
+  {"name": "Notre Dame Cathedral", "lat": 48.8530, "lng": 2.3499, "visit_time": 1.5},
+  {"name": "Arc de Triomphe", "lat": 48.8738, "lng": 2.2950, "visit_time": 1.5},
+  {"name": "Montmartre (Sacré-Cœur)", "lat": 48.8867, "lng": 2.3431, "visit_time": 2},
+  {"name": "Musée d'Orsay", "lat": 48.8600, "lng": 2.3266, "visit_time": 2},
+  {"name": "Sainte-Chapelle", "lat": 48.8554, "lng": 2.3450, "visit_time": 1},
+  {"name": "Luxembourg Gardens", "lat": 48.8462, "lng": 2.3372, "visit_time": 1.5},
+  {"name": "Palais Garnier (Opera)", "lat": 48.8719, "lng": 2.3316, "visit_time": 1},
+  {"name": "Centre Pompidou", "lat": 48.8606, "lng": 2.3522, "visit_time": 1.5},
+  {"name": "Panthéon", "lat": 48.8462, "lng": 2.3460, "visit_time": 1},
+  {"name": "Seine River Cruise (Pont Neuf)", "lat": 48.8572, "lng": 2.3417, "visit_time": 1}
+]

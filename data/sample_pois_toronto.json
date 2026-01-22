@@ -1,0 +1,14 @@
+[
+  {"name": "CN Tower", "lat": 43.6426, "lng": -79.3871, "visit_time": 2.0},
+  {"name": "Royal Ontario Museum", "lat": 43.6677, "lng": -79.3948, "visit_time": 2.5},
+  {"name": "St. Lawrence Market", "lat": 43.6487, "lng": -79.3717, "visit_time": 2.0},
+  {"name": "Casa Loma", "lat": 43.6780, "lng": -79.4094, "visit_time": 2.0},
+  {"name": "Distillery District", "lat": 43.6504, "lng": -79.3597, "visit_time": 1.5},
+  {"name": "Ripley's Aquarium of Canada", "lat": 43.6426, "lng": -79.3858, "visit_time": 1.5},
+  {"name": "High Park", "lat": 43.6465, "lng": -79.4637, "visit_time": 2.5},
+  {"name": "Kensington Market", "lat": 43.6550, "lng": -79.4011, "visit_time": 1.5},
+  {"name": "Nathan Phillips Square", "lat": 43.6536, "lng": -79.3840, "visit_time": 0.75},
+  {"name": "Harbourfront Centre", "lat": 43.6386, "lng": -79.3790, "visit_time": 1.5},
+  {"name": "Eaton Centre (shopping)", "lat": 43.6532, "lng": -79.3802, "visit_time": 1.0},
+  {"name": "Toronto Islands (Centre Island)", "lat": 43.6211, "lng": -79.3786, "visit_time": 3.0}
+]

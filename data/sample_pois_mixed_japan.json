@@ -1,0 +1,15 @@
+[
+  {"name": "Senso-ji Temple (Asakusa, Tokyo)", "lat": 35.7148, "lng": 139.7967, "visit_time": 1.5},
+  {"name": "Shibuya Crossing (Tokyo)", "lat": 35.6595, "lng": 139.7005, "visit_time": 0.75},
+  {"name": "Meiji Shrine (Tokyo)", "lat": 35.6764, "lng": 139.6993, "visit_time": 1.0},
+  {"name": "Fushimi Inari Taisha (Kyoto)", "lat": 34.9671, "lng": 135.7727, "visit_time": 1.5},
+  {"name": "Kiyomizu-dera (Kyoto)", "lat": 34.9949, "lng": 135.7850, "visit_time": 1.5},
+  {"name": "Kinkaku-ji (Golden Pavilion, Kyoto)", "lat": 35.0394, "lng": 135.7292, "visit_time": 1.0},
+  {"name": "Himeji Castle", "lat": 34.8394, "lng": 134.6939, "visit_time": 2.0},
+  {"name": "Itsukushima Shrine (Miyajima)", "lat": 34.2966, "lng": 132.3199, "visit_time": 2.0},
+  {"name": "Mount Fuji (Fifth Station)", "lat": 35.3606, "lng": 138.7274, "visit_time": 4.0},
+  {"name": "Hiroshima Peace Memorial Park", "lat": 34.3853, "lng": 132.4553, "visit_time": 1.5},
+  {"name": "Nara Park (deer)", "lat": 34.6851, "lng": 135.8048, "visit_time": 1.5},
+  {"name": "Okinawa Beach (Naha)", "lat": 26.2124, "lng": 127.6809},
+  {"name": "Lake Towada (Aomori)", "lat": 40.4670, "lng": 140.9091, "visit_time": 2.5}
+]

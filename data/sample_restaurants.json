@@ -1,0 +1,8 @@
+[
+  {"name": "Le Jules Verne", "lat": 48.8583, "lng": 2.2946, "rating": 4.6, "reviews": 1200},
+  {"name": "Café Marly", "lat": 48.8610, "lng": 2.3365, "rating": 4.4, "reviews": 850},
+  {"name": "Le Consulat", "lat": 48.8860, "lng": 2.3410, "rating": 4.3, "reviews": 540},
+  {"name": "L'Ambroisie", "lat": 48.8557, "lng": 2.3622, "rating": 4.8, "reviews": 900},
+  {"name": "Le Procope", "lat": 48.8530, "lng": 2.3388, "rating": 4.2, "reviews": 1300},
+  {"name": "Chez Julien", "lat": 48.8559, "lng": 2.3612, "rating": 4.3, "reviews": 780}
+]

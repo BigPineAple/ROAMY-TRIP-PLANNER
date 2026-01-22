@@ -1,0 +1,14 @@
+[
+  {"name": "British Museum", "lat": 51.5194, "lng": -0.1269, "visit_time": 2.0},
+  {"name": "Tower of London", "lat": 51.5081, "lng": -0.0759, "visit_time": 2.5},
+  {"name": "London Eye", "lat": 51.5033, "lng": -0.1196, "visit_time": 1.5},
+  {"name": "Buckingham Palace", "lat": 51.5014, "lng": -0.1419, "visit_time": 1.0},
+  {"name": "Westminster Abbey", "lat": 51.4993, "lng": -0.1273, "visit_time": 1.5},
+  {"name": "Tate Modern", "lat": 51.5076, "lng": -0.0994, "visit_time": 1.5},
+  {"name": "St Paul's Cathedral", "lat": 51.5138, "lng": -0.0984, "visit_time": 1.0},
+  {"name": "Camden Market", "lat": 51.5416, "lng": -0.1420, "visit_time": 1.5},
+  {"name": "Piccadilly Circus", "lat": 51.5101, "lng": -0.1337, "visit_time": 0.75},
+  {"name": "Covent Garden", "lat": 51.5116, "lng": -0.1237, "visit_time": 1.0},
+  {"name": "Natural History Museum", "lat": 51.4967, "lng": -0.1764, "visit_time": 2.0},
+  {"name": "Kensington Palace", "lat": 51.5059, "lng": -0.1877, "visit_time": 1.5}
+]

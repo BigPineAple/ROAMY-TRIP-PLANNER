@@ -1,0 +1,8 @@
+[
+  {"name": "Dishoom Covent Garden", "lat": 51.5136, "lng": -0.1247, "rating": 4.6, "reviews": 9800},
+  {"name": "Sketch (The Lecture Room)", "lat": 51.5109, "lng": -0.1426, "rating": 4.6, "reviews": 2200},
+  {"name": "Flat Iron", "lat": 51.5138, "lng": -0.1306, "rating": 4.4, "reviews": 5400},
+  {"name": "The Ledbury", "lat": 51.5165, "lng": -0.2029, "rating": 4.7, "reviews": 2400},
+  {"name": "Rules (Covent Garden)", "lat": 51.5120, "lng": -0.1246, "rating": 4.5, "reviews": 3200},
+  {"name": "Hawksmoor Seven Dials", "lat": 51.5119, "lng": -0.1282, "rating": 4.6, "reviews": 4100}
+]

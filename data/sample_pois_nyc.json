@@ -1,0 +1,14 @@
+[
+  {"name": "Statue of Liberty", "lat": 40.6892, "lng": -74.0445, "visit_time": 2.0},
+  {"name": "Central Park", "lat": 40.785091, "lng": -73.968285, "visit_time": 3.0},
+  {"name": "Times Square", "lat": 40.7580, "lng": -73.9855, "visit_time": 1.5},
+  {"name": "Metropolitan Museum of Art", "lat": 40.7794, "lng": -73.9632, "visit_time": 2.5},
+  {"name": "Brooklyn Bridge", "lat": 40.7061, "lng": -73.9969, "visit_time": 1.0},
+  {"name": "Rockefeller Center", "lat": 40.7587, "lng": -73.9787, "visit_time": 1.0},
+  {"name": "One World Observatory", "lat": 40.7130, "lng": -74.0132, "visit_time": 1.5},
+  {"name": "High Line", "lat": 40.7479, "lng": -74.0049, "visit_time": 1.5},
+  {"name": "Guggenheim Museum", "lat": 40.7829, "lng": -73.9590, "visit_time": 1.5},
+  {"name": "Fifth Avenue (shopping)", "lat": 40.7601, "lng": -73.9756, "visit_time": 1.0},
+  {"name": "Bryant Park", "lat": 40.7536, "lng": -73.9832, "visit_time": 1.0},
+  {"name": "Flatiron Building", "lat": 40.7411, "lng": -73.9897, "visit_time": 0.75}
+]

@@ -1,0 +1,8 @@
+[
+  {"name": "Quay Restaurant", "lat": -33.8606, "lng": 151.2126, "rating": 4.7, "reviews": 2800},
+  {"name": "Bennelong", "lat": -33.8599, "lng": 151.2153, "rating": 4.6, "reviews": 1600},
+  {"name": "Fish at the Rocks", "lat": -33.8590, "lng": 151.2095, "rating": 4.4, "reviews": 1200},
+  {"name": "Tetsuya's", "lat": -33.8689, "lng": 151.2100, "rating": 4.8, "reviews": 2300},
+  {"name": "Icebergs Dining Room", "lat": -33.8928, "lng": 151.2743, "rating": 4.5, "reviews": 3000},
+  {"name": "Mr. Wong", "lat": -33.8698, "lng": 151.2063, "rating": 4.4, "reviews": 4100}
+]

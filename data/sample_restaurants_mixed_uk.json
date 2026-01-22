@@ -1,0 +1,8 @@
+[
+  {"name": "London Classics", "lat": 51.5099, "lng": -0.1181, "rating": 4.4, "reviews": 2600},
+  {"name": "Stonehenge Café", "lat": 51.1790, "lng": -1.8263, "rating": 4.0, "reviews": 420},
+  {"name": "Bath Terrace Restaurant", "lat": 51.3815, "lng": -2.3592, "rating": 4.2, "reviews": 810},
+  {"name": "York Riverside", "lat": 53.9620, "lng": -1.0810, "rating": 4.1, "reviews": 300},
+  {"name": "Edinburgh Castle Inn", "lat": 55.9486, "lng": -3.1999, "rating": 4.3, "reviews": 1200},
+  {"name": "Causeway Seafood", "lat": 55.2407, "lng": -6.5115, "rating": 4.2, "reviews": 500}
+]

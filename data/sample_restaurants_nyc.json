@@ -1,0 +1,8 @@
+[
+  {"name": "Le Bernardin", "lat": 40.761557, "lng": -73.981663, "rating": 4.7, "reviews": 4200},
+  {"name": "Gramercy Tavern", "lat": 40.7385, "lng": -73.9881, "rating": 4.6, "reviews": 3100},
+  {"name": "Katz's Delicatessen", "lat": 40.7223, "lng": -73.9874, "rating": 4.4, "reviews": 21000},
+  {"name": "Eleven Madison Park", "lat": 40.7416, "lng": -73.9874, "rating": 4.7, "reviews": 5200},
+  {"name": "Joe's Pizza (Greenwich)", "lat": 40.7306, "lng": -74.0027, "rating": 4.2, "reviews": 15000},
+  {"name": "Peter Luger Steak House", "lat": 40.7099, "lng": -73.9625, "rating": 4.6, "reviews": 18000}
+]

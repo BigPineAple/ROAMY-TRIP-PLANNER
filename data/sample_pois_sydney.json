@@ -1,0 +1,14 @@
+[
+  {"name": "Sydney Opera House", "lat": -33.8568, "lng": 151.2153, "visit_time": 1.5},
+  {"name": "Harbour Bridge", "lat": -33.8523, "lng": 151.2108, "visit_time": 1.0},
+  {"name": "Bondi Beach", "lat": -33.8908, "lng": 151.2743, "visit_time": 2.0},
+  {"name": "The Rocks", "lat": -33.8599, "lng": 151.2090, "visit_time": 1.5},
+  {"name": "Royal Botanic Garden", "lat": -33.8642, "lng": 151.2166, "visit_time": 1.5},
+  {"name": "Manly Beach", "lat": -33.7986, "lng": 151.2871, "visit_time": 2.0},
+  {"name": "Darling Harbour", "lat": -33.8731, "lng": 151.1996, "visit_time": 1.0},
+  {"name": "Art Gallery of NSW", "lat": -33.8688, "lng": 151.2160, "visit_time": 1.5},
+  {"name": "Queen Victoria Building", "lat": -33.8723, "lng": 151.2060, "visit_time": 1.0},
+  {"name": "Taronga Zoo", "lat": -33.8433, "lng": 151.2413, "visit_time": 2.5},
+  {"name": "Circular Quay", "lat": -33.8615, "lng": 151.2129, "visit_time": 1.0},
+  {"name": "Barangaroo Reserve", "lat": -33.8590, "lng": 151.1992, "visit_time": 1.0}
+]

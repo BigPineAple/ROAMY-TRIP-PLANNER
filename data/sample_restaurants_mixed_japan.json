@@ -1,0 +1,8 @@
+[
+  {"name": "Asakusa Sushi House", "lat": 35.7148, "lng": 139.7967, "rating": 4.5, "reviews": 1800},
+  {"name": "Shibuya Ramen Bar", "lat": 35.6595, "lng": 139.7005, "rating": 4.4, "reviews": 3200},
+  {"name": "Kyoto Tea & Dining", "lat": 35.0116, "lng": 135.7681, "rating": 4.3, "reviews": 900},
+  {"name": "Himeji Castle Café", "lat": 34.8394, "lng": 134.6939, "rating": 4.1, "reviews": 260},
+  {"name": "Fuji View Restaurant", "lat": 35.3606, "lng": 138.7274, "rating": 4.2, "reviews": 720},
+  {"name": "Hiroshima Okonomiyaki", "lat": 34.3853, "lng": 132.4553, "rating": 4.4, "reviews": 1100}
+]

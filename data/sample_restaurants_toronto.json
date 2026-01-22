@@ -1,0 +1,8 @@
+[
+  {"name": "Alo", "lat": 43.6485, "lng": -79.3940, "rating": 4.6, "reviews": 2300},
+  {"name": "Richmond Station", "lat": 43.6505, "lng": -79.3790, "rating": 4.6, "reviews": 5400},
+  {"name": "Pai Northern Thai Kitchen", "lat": 43.6536, "lng": -79.3830, "rating": 4.5, "reviews": 9500},
+  {"name": "Canoe", "lat": 43.6468, "lng": -79.3759, "rating": 4.6, "reviews": 1800},
+  {"name": "Bar Isabel", "lat": 43.6463, "lng": -79.3992, "rating": 4.5, "reviews": 3500},
+  {"name": "Buca", "lat": 43.6478, "lng": -79.4026, "rating": 4.4, "reviews": 2200}
+]
